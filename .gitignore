@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pcap
+*.log
+*.sam
+*.ccache
+.venv/
+venv/
